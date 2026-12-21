@@ -1,19 +1,15 @@
-# Hey, I'm Ridmi 👋
+## Hey, I'm Ridmi 👋
 
-Software Engineer with a BSc (Hons) in Software Engineering (Second Class Upper Division) from the University of Bedfordshire, UK, in affiliation with SLIIT, Sri Lanka.
+Software engineer based in Sri Lanka. I build full-stack applications
+and work with applied AI through freelance projects and research.
 
-Currently working as an independent Freelance Full-Stack Developer, building web applications and exploring new technologies, particularly AI.
+Mostly working with TypeScript, React, Next.js, Node.js and Python.
+Also interested in computer vision and open-source development.
 
-### Tech Stack
-JavaScript · TypeScript · Python · Java · React · Next.js · Node.js · Express · MongoDB · MySQL
+Open to full-time, contract and freelance opportunities,
+including remote work and relocation.
 
-### Interests
-Full-Stack Development · AI/ML · Computer Vision · Software Engineering
+[Portfolio](https://ridmivancuylenburg.vercel.app/) ·
+[LinkedIn](https://www.linkedin.com/in/ridmivancuylenburg/) ·
+[Email](mailto:heyridmi@gmail.com)
 
-### Open to Opportunities
-Freelance · Contract · Full-time
-
-Open to remote, hybrid, on-site opportunities and international relocation.
-
-### Find Me
-[LinkedIn](https://www.linkedin.com/in/ridmivancuylenburg/) · [Portfolio](https://ridmivancuylenburg.vercel.app/) · [Email](mailto:heyridmi@gmail.com)
